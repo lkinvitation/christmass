@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3b101d">
+  <title>Merry Christmas, Baby ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+  <div class="background-glow"></div>
+  <div class="snow-layer" id="snowLayer"></div>
+  <div class="light-string">✦　●　✧　●　✦　●　✧　●　✦</div>
+
+  <header class="topbar">
+    <div class="brand">❤️ A Christmas Surprise</div>
+    <div class="page-count" id="pageCount">01 / 12</div>
+  </header>
+
+  <main id="pages">
+
+    <section class="page active" id="page1">
+      <div class="christmas-label">✧ A LITTLE CHRISTMAS MAGIC ✧</div>
+      <div class="hero-decoration">🎄</div>
+      <h1 class="hero-title">Merry<br><span>Christmas</span></h1>
+      <h2 class="recipient">Baby ❤️</h2>
+      <p class="intro" data-content="intro"></p>
+      <button class="main-button" data-next>Open your gift ✨</button>
+      <div class="bottom-decoration">❄️　🎁　❄️</div>
+    </section>
+
+    <section class="page" id="page2">
+      <div class="christmas-label">A MESSAGE FROM MY HEART</div>
+      <div class="ornament">❤️</div>
+      <h1 data-content="welcomeTitle"></h1>
+      <p class="message" data-content="welcomeMessage"></p>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page3">
+      <div class="christmas-label">LITTLE MOMENTS, BIG MEMORIES</div>
+      <h1>Our Memories 📸</h1>
+      <p class="subtext">Some moments deserve to be kept forever.</p>
+      <div class="gallery" id="gallery"></div>
+      <button class="main-button" data-next>Next memory →</button>
+    </section>
+
+    <section class="page" id="page4">
+      <div class="christmas-label">A LITTLE LOOK BACK</div>
+      <h1>Our Little Story ✨</h1>
+      <div class="story-list" id="storyList"></div>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page5">
+      <div class="christmas-label">WORDS I WANT YOU TO KNOW</div>
+      <div class="envelope">💌</div>
+      <h1>A Letter for You</h1>
+      <div class="letter-card">
+        <p id="letterText"></p>
+      </div>
+      <button class="main-button" id="letterButton">Read my letter ❤️</button>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page6">
+      <div class="christmas-label">A LITTLE CHRISTMAS VIDEO</div>
+      <h1>Moments to Remember 🎬</h1>
+      <p class="subtext">A small collection of memories.</p>
+      <div class="video-frame">
+        <video id="memoryVideo" controls playsinline webkit-playsinline preload="metadata" poster="poster.jpg">
+          <source src="video.mp4" type="video/mp4">
+          Your browser cannot play this video.
+        </video>
+      </div>
+      <p class="video-note">Turn up the volume and enjoy ❤️</p>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page7">
+      <div class="christmas-label">A LITTLE CHRISTMAS FUN</div>
+      <h1>Make a Christmas Wish ⭐</h1>
+      <p class="message">May this season bring you happiness, peace and beautiful surprises.</p>
+      <div class="wish-box" id="wishBox">🎄 Tap the button for a little wish 🎄</div>
+      <button class="main-button" id="wishButton">Give me a wish ✨</button>
+      <button class="main-button" data-next>Next →</button>
+    </section>
+
+    <section class="page" id="page8">
+      <div class="christmas-label">A LITTLE SOMETHING SPECIAL</div>
+      <h1>Our Christmas Cartoon ❤️</h1>
+      <div class="cartoon-frame">
+        <img src="cartoon-couple.png" alt="Christmas cartoon couple" id="cartoonImage">
+      </div>
+      <p class="subtext">A little Christmas picture made with love.</p>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page9">
+      <div class="christmas-label">A LITTLE SURPRISE</div>
+      <h1>Choose a Gift 🎁</h1>
+      <p class="subtext">Which Christmas gift would you open?</p>
+      <div class="gift-grid">
+        <button class="gift" data-gift="0">🎁<span>Gift 1</span></button>
+        <button class="gift" data-gift="1">🎁<span>Gift 2</span></button>
+        <button class="gift" data-gift="2">🎁<span>Gift 3</span></button>
+      </div>
+      <p class="gift-result" id="giftResult">Choose one little gift ❤️</p>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page10">
+      <div class="christmas-label">A WISH FOR THE FUTURE</div>
+      <h1>May Your Days Be Beautiful ✨</h1>
+      <img class="future-image" src="future.jpg" alt="A beautiful future memory">
+      <p class="message" data-content="futureMessage"></p>
+      <button class="main-button" data-next>Continue →</button>
+    </section>
+
+    <section class="page" id="page11">
+      <div class="christmas-label">MY CHRISTMAS WISH FOR YOU</div>
+      <div class="big-star">🌟</div>
+      <h1>Stay Happy, Always</h1>
+      <p class="message" data-content="finalMessage"></p>
+      <button class="main-button" data-next>One last message →</button>
+    </section>
+
+    <section class="page" id="page12">
+      <div class="christmas-label">WITH LOVE ❤️</div>
+      <div class="final-tree">🎄</div>
+      <h1>Merry Christmas,<br><span>Baby ❤️</span></h1>
+      <p class="message" data-content="lastMessage"></p>
+      <div class="final-decoration">❄️ ✨ 🎁 ✨ ❄️</div>
+      <button class="main-button" id="restartButton">Watch again ↻</button>
+    </section>
+
+  </main>
+
+  <footer class="controls">
+    <button id="backButton" class="small-button">← Back</button>
+    <button id="musicButton" class="small-button">♫ Play music</button>
+  </footer>
+
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
